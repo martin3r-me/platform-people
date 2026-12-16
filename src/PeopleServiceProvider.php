@@ -170,6 +170,16 @@ class PeopleServiceProvider extends ServiceProvider
             $registry->register(new \Platform\People\Tools\GetDevelopmentTool());
             $registry->register(new \Platform\People\Tools\GetImpactTool());
 
+            // Abwesenheiten (Lookup der Typen + Dokumentation je Mitarbeiter)
+            $registry->register(new \Platform\People\Tools\ListAbsenceTypesTool());
+            $registry->register(new \Platform\People\Tools\CreateAbsenceTypeTool());
+            $registry->register(new \Platform\People\Tools\UpdateAbsenceTypeTool());
+            $registry->register(new \Platform\People\Tools\DeleteAbsenceTypeTool());
+            $registry->register(new \Platform\People\Tools\ListAbsencesTool());
+            $registry->register(new \Platform\People\Tools\CreateAbsenceTool());
+            $registry->register(new \Platform\People\Tools\UpdateAbsenceTool());
+            $registry->register(new \Platform\People\Tools\DeleteAbsenceTool());
+
             // Gedächtnis der Agenten (Regeln lesen, Kuratier-Entwürfe) + alte organization-Namen als Alias
             $registry->register(new \Platform\People\Tools\ListAgentRulesTool());
             $registry->register(new \Platform\People\Tools\CreateAgentCurationDraftTool());

@@ -8,6 +8,7 @@ use Platform\People\Livewire\Employer\Index as EmployerIndex;
 use Platform\People\Livewire\JobProfile\Index as JobProfileIndex;
 use Platform\People\Livewire\JobProfile\Show as JobProfileShow;
 use Platform\People\Livewire\Skill\Index as SkillIndex;
+use Platform\People\Livewire\Absence\Types as AbsenceTypes;
 
 // Modul-Dashboard (Startseite)
 Route::get('/', Dashboard::class)->name('people.dashboard');
@@ -25,3 +26,6 @@ Route::get('/job-profiles/{jobProfile}', JobProfileShow::class)->name('people.jo
 
 // Skills (Katalog + Matrix)
 Route::get('/skills', SkillIndex::class)->name('people.skills.index');
+
+// Abwesenheitstypen (Lookup, Settings)
+Route::get('/absence-types', AbsenceTypes::class)->name('people.absence-types.index');
