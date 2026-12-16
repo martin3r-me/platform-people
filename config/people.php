@@ -63,6 +63,11 @@ return [
                     'route' => 'people.skills.index',
                     'icon'  => 'heroicon-o-academic-cap',
                 ],
+                [
+                    'label' => 'Abwesenheitstypen',
+                    'route' => 'people.absence-types.index',
+                    'icon'  => 'heroicon-o-calendar-days',
+                ],
             ],
         ],
     ],

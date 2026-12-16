@@ -152,6 +152,10 @@
                     </x-nx-card>
 
                     @unless($isAgent)
+                        @livewire('people.employee.absences', ['employeeId' => $employee->id], key('employee-absences-' . $employee->id))
+                    @endunless
+
+                    @unless($isAgent)
                         <x-nx-card flush>
                             <div class="flex items-center justify-between px-4 pt-3 pb-1">
                                 <span class="text-[11px] font-medium uppercase tracking-wide text-[color:var(--nx-faint)]">Kontakt (CRM)</span>
